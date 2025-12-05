@@ -11,6 +11,8 @@ function getPlugins() {
   return plugins;
 }
 
-export default defineConfig({
-  plugins: getPlugins(),
-});
+export default defineConfig({export default defineConfig({
+  base: './',
+  plugins: [vue()],
+  resolve: { ... }
+})
